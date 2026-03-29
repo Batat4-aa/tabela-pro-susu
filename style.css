@@ -1,0 +1,42 @@
+*{box-sizing: border-box;
+    margin: 0;
+font-family: sanc;}
+@font-face {
+    font-family: sanc;
+    src: url(Roboto/download_rede_interna.zip);
+}
+
+table{width: 90%;
+height: 100vh;
+margin: auto
+;}
+
+td{width: 5%;
+height: 8vh;}
+
+.border{border: solid;
+text-align: center;}
+
+div{text-align: left;}
+
+body{background-color: rgb(145, 145, 145);}
+
+.naometais{background-color: rgb(65, 160, 116);}
+
+.gasesnobres{background-color: rgb(43, 123, 228);}
+
+.metaisdetransicao{background-color: rgb(250, 101, 101);}
+
+.outrosmetais{background-color: aquamarine;}
+
+.semimetais{background-color: rgb(150, 218, 106);}
+
+.metaisalcalinos{background-color: rgb(252, 135, 92);}
+
+.metaisterrosos{background-color: rgb(253, 228, 84);}
+
+.lantanideos{background-color: rgb(165, 213, 255);}
+
+.actinidios{background-color: rgb(160, 103, 252);
+}
+.halogenios{background-color: rgb(171, 216, 255);}
